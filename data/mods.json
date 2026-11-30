@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "verification": "All 14 Reddit threads opened in a real browser on 2026-10-20; dates are post dates (UTC), quotes are verbatim unless marked paraphrase.",
   "current_patch": {
     "label": "PS5 1.001.012",
@@ -9,6 +9,16 @@
     "official_url": "https://elderscrolls.bethesda.net/en-US/news/skyrim-update-august-20"
   },
   "changes": [
+    {
+      "date": "2026-11-30",
+      "text": "Added 7 mods from r/ps5skyrimmods reports (Nov 27 to 30), taking the tracker to 79. Works: Holidays - PS5 (restart the game after downloading) and AI Overhaul. Mixed reports: Fire and Blood and Apothecary. Unknown (not crash reports): Stronger Dragons, Epic Redbags Solitude (PS5) and Moss Shaders Restored. Amazing Follower Tweaks moves from Unknown to Mixed after a works report. A patch for Faithful Faces is reported to fix Danica Pure-Spring's face. Hjertesten Hall and Ordinator each get a new report.",
+      "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y85jj2/holidays_mod_dependencies/"
+    },
+    {
+      "date": "2026-11-27",
+      "text": "Added 12 mods from r/ps5skyrimmods reports (Nov 23 to 27), taking the tracker to 72. Works: Master the Summit, See Enchantments PS5 and Cut and Color: Swindy Hair Remake. Mixed reports: Enhanced Blood Textures and Faithful Faces. Reported crashes: Rvnnyk's Health Bars and Vibrant Weapons Lite. Unknown (not crash reports): Nature of the Wild Lands, Nature of Fabled Forests, TLS FPS Mother Load (PS4 version), Cloaks & Capes and The Great City of Winterhold. Window Shadows Ultimate gets a works report (still Unknown), and Skyland AIO gets a PS4 side note.",
+      "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y598g6/just_made_a_new_lo_and_everything_seems_to_run/"
+    },
     {
       "date": "2026-11-23",
       "text": "Added 16 mods from r/ps5skyrimmods reports (Nov 16 to 22), taking the tracker to 60. Works: Azurite Weathers III, Nordskog 2K and Happy Little Trees. Mixed reports: Survivalist, Mysticism, JK's Skyrim, JK's College of Winterhold, Obscure College of Winterhold and Cheat Room (CegoPorts). Reported crashes: Children of the Wave and CBBE. Unknown: Alternate Start - Live Another Life, Amazing Follower Tweaks, Serana Dialogue Addon, Nordic UI and Sacrosanct. Last Seed gets a new report that the shrines-don't-cure-diseases setting didn't work (still Mixed). Cheat Room XB1 gets a note that the Xbox-ported upload didn't have the telekinesis-arrows bug for one player.",
@@ -771,6 +781,18 @@
           "note": "PS4 report, so it doesn't count toward the PS5 status.",
           "verdict": "works",
           "verified": "read via Reddit feed 2026-10-22"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y3y2hp/skyland_aio_not_working_on_ps4/",
+          "date": "2026-11-23",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Skyland AIO not working on ps4",
+          "quote": "when I start up a new game the textures don't render and they're all black.",
+          "note": "PS4: black textures even with a stripped-down load order. Side note only, not counted for PS5.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27",
+          "platform": "PS4"
         }
       ]
     },
@@ -943,7 +965,7 @@
       "name": "Hjertesten Hall",
       "category": "Player Home",
       "status": "works",
-      "summary": "Two players crashed when activating the former steward's treasure pile during the purchase quest. Both fixed it with load order: one moved it near the bottom (just above water mods), the other put it dead last until the quest was done. One suggested a landscape, tree or grass mod conflict.",
+      "summary": "Two players crashed when activating the former steward's treasure pile during the purchase quest. Both fixed it with load order: one moved it near the bottom (just above water mods), the other put it dead last until the quest was done. One suggested a landscape, tree or grass mod conflict. A third player runs it near the bottom of a 250+ mod list and says it usually holds up really well.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1xcr19d/hjertesten_hall_bug/",
@@ -977,6 +999,17 @@
           "note": "Same player as the original crash report, after moving it to the end of the load order.",
           "verdict": "works",
           "verified": "read via Reddit feed 2026-10-26"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6ba8d/the_crash_was_the_best_thing_that_couldve_happened/19t9v8tstbqrk/",
+          "date": "2026-11-27",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Sandman2041 on “THE CRASH WAS THE BEST THING THAT COULD’VE HAPPENED”",
+          "quote": "I have a whole town full of NPCs I collected between aft and the hall mod and for the most part it usually holds up really well.",
+          "note": "Running Hjertesten Hall and Amazing Follower Tweaks at the bottom of a 250+ mod list on a base PS5.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-30"
         }
       ],
       "id": "hjertesten-hall",
@@ -1163,7 +1196,7 @@
       "name": "Ordinator - Perks of Skyrim",
       "category": "Perks",
       "status": "unknown",
-      "summary": "After a recent update, one player said Ordinator claimed it was missing files. Two commenters said it isn't broken: enable it while offline, and the updated Enai mods now require Simple Workaround Framework. Nobody has confirmed it working after the update yet.",
+      "summary": "After a recent update, one player said Ordinator claimed it was missing files. Two commenters said it isn't broken: enable it while offline, and the updated Enai mods now require Simple Workaround Framework. On Nov 29 another player said they're running it with Apothecary and Summermyst and didn't mention any problems with it.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1xrmp5p/ordinator_update_seems_to_be_broken_for_ps5/",
@@ -1175,6 +1208,17 @@
           "note": "Not a crash: a 'missing files' message after updating. Suggested fixes in the comments: enable it offline (u/BarristanWhitebeard) and install Simple Workaround Framework, which 'All of the Enairim updated mods now require' (u/Stardust_Kitsune).",
           "verdict": "unknown",
           "verified": "read via Reddit feed 2026-11-16"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6mpmz/apothecary_and_summermyst_compatability/19tcd21aplule/",
+          "date": "2026-11-29",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/noface8137 on “Apothecary and Summermyst Compatability”",
+          "quote": "I'm running apothecary, ordinator and summermyst all together.",
+          "note": "A player who is currently running Ordinator. They don't say which version, and they report no problems with Ordinator itself.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-30"
         }
       ],
       "id": "ordinator",
@@ -1625,7 +1669,7 @@
       "name": "Window Shadows Ultimate",
       "category": "Lighting",
       "status": "unknown",
-      "summary": "One player saw a big FPS drop near the Dragonsreach windows, pop-in in the Bleak Falls Barrow word wall room, and white shadows in the Volkihar courtyard at night. No crashes, and they asked whether their load order might be the cause, so it may be setup-specific.",
+      "summary": "One player saw a big FPS drop near the Dragonsreach windows, pop-in in the Bleak Falls Barrow word wall room, and white shadows in the Volkihar courtyard at night, and asked whether their load order might be the cause. On Nov 27, another player said they're enjoying it together with Luminosity (LLO). No crashes reported.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1xxned5/windows_shadows_ultimate_bugs/",
@@ -1637,6 +1681,17 @@
           "note": "Not a crash: FPS drop and visual glitches. The poster asked 'I made wrong load order?', so the cause isn't confirmed.",
           "verdict": "unknown",
           "verified": "read via Reddit feed 2026-11-16"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6huns/should_i_use_luminosity_lighting_overhaul_or/19t90md4fw4io/",
+          "date": "2026-11-27",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Zestyclose-Bug-8339 on “Should I use Luminosity lighting overhaul or Skyrim is luminous?”",
+          "quote": "Currently using LLO along with Window Shadows Ultimate and am enjoying that combo a lot.",
+          "note": null,
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-27"
         }
       ],
       "id": "window-shadows-ultimate",
@@ -2086,8 +2141,8 @@
     {
       "name": "Amazing Follower Tweaks",
       "category": "Followers",
-      "status": "unknown",
-      "summary": "One player couldn't enable Amazing Follower Tweaks: Creations said it depends on files that aren't present, even after they tried enabling it offline. They also said Ordinator wasn't working for them, without the same level of detail. This is a single report, so it isn't confirmed either way yet.",
+      "status": "mixed",
+      "summary": "One player couldn't enable Amazing Follower Tweaks: Creations said it depends on files that aren't present, even after they tried enabling it offline. Another player runs it at the bottom of a 250+ mod list on a base PS5 with a town full of followers and says it usually holds up really well.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y0yxql/can_someone_help_me_please/",
@@ -2110,6 +2165,17 @@
           "note": "Not a crash: a missing-files message when enabling the mod, and the usual offline workaround did not help this player.",
           "verdict": "unknown",
           "verified": "read via public Reddit archive 2026-11-23"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6ba8d/the_crash_was_the_best_thing_that_couldve_happened/19t9v8tstbqrk/",
+          "date": "2026-11-27",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Sandman2041 on “THE CRASH WAS THE BEST THING THAT COULD’VE HAPPENED”",
+          "quote": "I have a whole town full of NPCs I collected between aft and the hall mod and for the most part it usually holds up really well.",
+          "note": "Running AFT and Hjertesten Hall at the bottom of a 250+ mod list on a base PS5, at about level 43, with only minor issues or rare crashes that don't repeat.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-30"
         }
       ],
       "id": "amazing-follower-tweaks",
@@ -2258,6 +2324,575 @@
       "id": "cheat-room-cegoports",
       "mod_last_updated": null,
       "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS"
+    },
+    {
+      "name": "Rvnnyk's Health Bars (PS5 SWF)",
+      "category": "UI / HUD",
+      "status": "crashes",
+      "summary": "Two players say this health bar mod crashed their game: one says it always crashes for them, another says it crashed periodically in the past. In a combat-crash thread, one commenter passed along that someone else stopped the crashes by setting the update frequency to the lowest level and turning off the enemy level display; we haven't seen a firsthand report of that fix yet.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y44dsq/simple_combat_animations_for_playstation_30/19t48qzpx2sv9/",
+          "date": "2026-11-24",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/YoreDrag-onight on “Simple Combat Animations For PlayStation {3.0}”",
+          "quote": "Rvvnk health bars is such a great mod but it always crashes for me.",
+          "note": null,
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y598g6/just_made_a_new_lo_and_everything_seems_to_run/19t6fuxfd4478/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/fyl_bot on “Just made a new LO and everything seems to run fine until I fight an enemy npc, then it crashes. I figured its because of conflicting animation mods, but I'm not sure which ones are worth keeping and to disable/delete?”",
+          "quote": "I had problems with rennyks health bars in the past. Crashed game for me periodically",
+          "note": null,
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "rvnnyks-health-bars",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Enhanced Blood Textures (EBT)",
+      "category": "Visuals / Combat",
+      "status": "mixed",
+      "summary": "One player gets frequent crashes when they use EBT or a health bar mod, while another says the Lite version doesn't crash for them. In a thread about crashes during fights, several commenters suggested switching to EBT Lite, but the poster hadn't confirmed a fix yet.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y44dsq/simple_combat_animations_for_playstation_30/19t593x1v7q8y/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/YoreDrag-onight on “Simple Combat Animations For PlayStation {3.0}”",
+          "quote": "I can't use HP bar or EBT without rampant crashes",
+          "note": "They aren't sure whether it's their load order or their console.",
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y598g6/just_made_a_new_lo_and_everything_seems_to_run/19t6dg18xbpkw/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Sirboredalot666 on “Just made a new LO and everything seems to run fine until I fight an enemy npc, then it crashes. I figured its because of conflicting animation mods, but I'm not sure which ones are worth keeping and to disable/delete?”",
+          "quote": "There's a lite version of blood texture I use doesn't crash on me",
+          "note": "This report is about the Lite version.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "enhanced-blood-textures",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Nature of the Wild Lands (NOTWL)",
+      "category": "Trees / Flora",
+      "status": "unknown",
+      "summary": "Not a crash report: one player's frame rate dropped to 20 to 30 FPS across the Falkreath forest and the southwest of the map, and it went away when they removed Nature of the Wild Lands. Another player saw janky trees and low FPS, and a third saw odd-looking trees near Riften with an earlier version, which restarting the game usually fixed. The author of the load order they used suggests NOTWL Tree Replacer for better performance.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y5l2f6/frames_drop_in_falkreath/19t6wwh1rss1v/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Even-Shoulder9852 on “Frames drop in Falkreath”",
+          "quote": "The issue was nature of the wild lands mod.",
+          "note": "Not a crash: frame drops in the Falkreath area.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y5l2f6/frames_drop_in_falkreath/19t6xwzcn86x1/",
+          "date": "2026-11-26",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/asleep_deep on “Frames drop in Falkreath”",
+          "quote": "So this was why all my trees were moving all janky and like low  fps",
+          "note": "Not a crash.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y4ujiv/anyone_know_how_to_stop_some_trees_billboarding/19t5b1q7thw2p/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Life_Psychology1237 on “Anyone know how to stop some trees billboarding in Nature of Fabled Forests?”",
+          "quote": "This happened to me too when I used an earlier version of 300mb NOTWL",
+          "note": "Odd-looking trees near Riften; restarting the app usually fixed it.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "nature-of-the-wild-lands",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Nature of Fabled Forests",
+      "category": "Trees / Flora",
+      "status": "unknown",
+      "summary": "Not a crash report: one player sees some trees billboarding (showing up flat) in the Reach and the tundra, even after trying the mod in many load order spots. Commenters suggested keeping tree mods low in the load order and clearing the cache after switching tree mods.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y4ujiv/anyone_know_how_to_stop_some_trees_billboarding/19t5adx8ykdya/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/fyl_bot on “Anyone know how to stop some trees billboarding in Nature of Fabled Forests?”",
+          "quote": "No like places in the reach and tundra mainly",
+          "note": "Not a crash: flat (billboarded) trees.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y4ujiv/anyone_know_how_to_stop_some_trees_billboarding/19t5cwxq0ud28/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/fyl_bot on “Anyone know how to stop some trees billboarding in Nature of Fabled Forests?”",
+          "quote": "K I think I’ve tested it every which way.",
+          "note": null,
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "nature-of-fabled-forests",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Faithful Faces - NPC Overhaul",
+      "category": "NPCs / Appearance",
+      "status": "mixed",
+      "summary": "Players like it for keeping NPCs close to vanilla, and one is using it with Sassy Salt and Wind. Two players saw a burned-looking face bug on specific NPCs (Danica Pure-Spring and Bryling). A patch came out on Nov 27, and a screenshot after it shows Danica looking normal. Nobody has said yet whether Bryling is fixed. No crashes reported.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y62o0w/faithful_faces_npc_overhaul/",
+          "date": "2026-11-26",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Faithful Faces - NPC Overhaul",
+          "quote": "lo probé con Sassy Salt and Wind y se ve genial",
+          "note": "Spanish: 'I tried it with Sassy Salt and Wind and it looks great.'",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y62o0w/faithful_faces_npc_overhaul/19t8y1bn9pfz7/",
+          "date": "2026-11-27",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Zestyclose-Bug-8339 on “Faithful Faces - NPC Overhaul”",
+          "quote": "But is anyone else getting a blackface type bug with Danica Pure Spring?",
+          "note": "Not a crash: face discoloration on one NPC.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y62o0w/faithful_faces_npc_overhaul/19t9f8lt65b8h/",
+          "date": "2026-11-27",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Life_Psychology1237 on “Faithful Faces - NPC Overhaul”",
+          "quote": "Bryling’s face has also become burned.",
+          "note": "Not a crash: face discoloration on one NPC.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y62o0w/faithful_faces_npc_overhaul/19ta4qr2sfyud/",
+          "date": "2026-11-27",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Zestyclose-Bug-8339 on “Faithful Faces - NPC Overhaul”",
+          "quote": "No need for the masks anymore :). Enjoy the game.",
+          "note": "Reply to a screenshot of Danica Pure-Spring looking normal after a patch was released that day; the player who posted it was testing the patch. No word yet on Bryling.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-30"
+        }
+      ],
+      "id": "faithful-faces-npc-overhaul",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Master the Summit",
+      "category": "Locations",
+      "status": "works",
+      "summary": "One player uses it with no clipping or other issues. Another sees a clipping problem near the Darkwater Crossing area when it's used with Immersive Fallen Trees.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y4cyky/master_the_summit_revised/19t4cnuzomiw0/",
+          "date": "2026-11-24",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Most-Formal2703 on “Master The Summit revised?”",
+          "quote": "I use it no clipping no issues at all",
+          "note": null,
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y4cyky/master_the_summit_revised/19t4cptunohes/",
+          "date": "2026-11-24",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Historical-Box8089 on “Master The Summit revised?”",
+          "quote": "There's a clipping issue with immersive Fallen Trees near dark water crossing.",
+          "note": "Clipping when used together with Immersive Fallen Trees.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "master-the-summit",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "TLS FPS Mother Load (PS4 version)",
+      "category": "Performance",
+      "status": "unknown",
+      "summary": "Not a crash report: on a base PS5, one player couldn't see the mountains and trees outside the walls from Dragonsreach. Removing the PS4 version of TLS FPS Mother Load brought the scenery back.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y3q8n1/cant_see_outside_landscape_from_whiterun_or/19t4twxgx7m6d/",
+          "date": "2026-11-24",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Unique_Sandwich1768 on “Can’t see outside landscape from Whiterun or Solitude.”",
+          "quote": "That’s it!!! I can see the mountains again",
+          "note": "Not a crash: missing distant scenery, fixed by removing this mod.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "tls-fps-mother-load",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Cloaks & Capes",
+      "category": "Armor / Clothing",
+      "status": "unknown",
+      "summary": "Not a crash report: one player traced a rainbow-face glitch that only hit Ancano to Cloaks & Capes, after testing their 231-mod load order piece by piece. No other caped NPCs had the glitch.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y5gd91/ancanos_face/19t6xalo7i0v8/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/TooTwoTiredBike on “Ancano’s Face”",
+          "quote": "It turns out I had forgotten I had Cloaks & Capes installed and THAT was the one that was the culprit!",
+          "note": "Not a crash: face discoloration on one NPC.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "cloaks-and-capes",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Vibrant Weapons Lite",
+      "category": "Weapons / Visuals",
+      "status": "crashes",
+      "summary": "One player had a crash to desktop when sheathing a weapon with Vibrant Weapons Lite, and switched to See Enchantments PS5 with no crash.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y4jjue/has_anyone_a_simple_4050ish_modlist_that_mostly/19t64lvaqs6zm/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Fit-Space6080 on “Has anyone a simple 40-50ish Modlist that mostly changes the Visuals ?”",
+          "quote": "I had 1 crash and it was from Vibrant Weapons Lite. Sheathing the weapon caused CTD.",
+          "note": null,
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "vibrant-weapons-lite",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "See Enchantments PS5",
+      "category": "Weapons / Visuals",
+      "status": "works",
+      "summary": "One player switched to it from Vibrant Weapons Lite and says it works better with no crash. They're still testing their load order.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y4jjue/has_anyone_a_simple_4050ish_modlist_that_mostly/19t64lvaqs6zm/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Fit-Space6080 on “Has anyone a simple 40-50ish Modlist that mostly changes the Visuals ?”",
+          "quote": "I switched to See-Enchantments PS5 and works better and no crash.",
+          "note": null,
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "see-enchantments-ps5",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Cut and Color: Swindy Hair Remake",
+      "category": "NPCs / Appearance",
+      "status": "works",
+      "summary": "One player says it works on the player and NPCs and the hair looks great. It's large (about 1 GB, per a commenter).",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y5l7cu/cut_and_color_swindy_hair_remake/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Cut and Color: Swindy Hair Remake",
+          "quote": "Funciona con el player y los NPCs, acabo de echarle un vistazo a algunos NPCs y se ven increíbles.",
+          "note": "Spanish: 'It works with the player and NPCs; I just took a look at some NPCs and they look incredible.'",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "cut-and-color-swindy-hair-remake",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "The Great City of Winterhold",
+      "category": "Cities / Towns",
+      "status": "unknown",
+      "summary": "Not a crash report: one player using The Great City of Winterhold says Nelacar is stuck in the walls of the inn, which blocks the Black Star quest. Nobody has said yet whether the mod causes it.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y5iujx/is_there_a_mod_where_you_can_summon_npcs/",
+          "date": "2026-11-25",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Is there a mod where you can summon npcs?",
+          "quote": "I have tgc of Winterhold and I was trying to do the black star quest but Nelecar is stuck in the walls of the inn.",
+          "note": "Not a crash: an NPC stuck in a wall during a quest.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-27"
+        }
+      ],
+      "id": "the-great-city-of-winterhold",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Holidays - PS5",
+      "category": "Immersion",
+      "status": "works",
+      "summary": "One player got a 'depends on files that aren't present' message when enabling Holidays - PS5. Restarting Skyrim after the download finished fixed it right away. The player said this happened with both the PS4 and PS5 uploads before the restart.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y85jj2/holidays_mod_dependencies/",
+          "date": "2026-11-29",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Holidays Mod Dependencies",
+          "quote": "I’m completely at a loss for what it wants. Has anyone gotten this mod to work, maybe?",
+          "note": "Not a crash: a missing-files message when enabling the mod (screenshot shows Holidays-PS5, 256 MB).",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-30"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y85jj2/holidays_mod_dependencies/19te0mckifadg/",
+          "date": "2026-11-29",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Cerasinia on “Holidays Mod Dependencies”",
+          "quote": "crying this worked immediately i feel so dumb lol thank you!",
+          "note": "Same player, after a commenter suggested restarting Skyrim once the download completes.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-30"
+        }
+      ],
+      "id": "holidays-ps5",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Fire and Blood",
+      "category": "Dragons / Creatures",
+      "status": "mixed",
+      "summary": "Players recommend Fire and Blood for harder dragon fights. One says the story mode version has worked great for them, but without story mode it caused crashes in their 200+ mod list. Another says it can easily crash your game.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6u6n6/looking_for_a_difficulty_mod_for_dragons/19tccw3w7ecxw/",
+          "date": "2026-11-29",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/noface8137 on “Looking for a difficulty mod for dragons”",
+          "quote": "Fire and blood story mode has worked great for me. Without story mode it'd cause crashes but I also run 200+ mods",
+          "note": "The player runs a large load order, so the crashes may not come from this mod alone.",
+          "verdict": "mixed",
+          "verified": "read via public Reddit archive 2026-11-30"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6u6n6/looking_for_a_difficulty_mod_for_dragons/19t9u4jtxxf5w/",
+          "date": "2026-11-27",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/National-Ad-4066 on “Looking for a difficulty mod for dragons”",
+          "quote": "Fire and Blood is good but it can easily crash your game though.",
+          "note": "General warning; no crash details given.",
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-11-30"
+        }
+      ],
+      "id": "fire-and-blood",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Stronger Dragons",
+      "category": "Dragons / Creatures",
+      "status": "unknown",
+      "summary": "Not a crash report: one player says Stronger Dragons by Chaszyrr doesn't seem to take effect in their load order, whether placed above or below their other dragon mods.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6u6n6/looking_for_a_difficulty_mod_for_dragons/",
+          "date": "2026-11-27",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Looking for a difficulty mod for dragons",
+          "quote": "I’m currently using \"Stronger Dragons\" by Chaszyrr, but for some reason, it doesn’t seem to work in my load order.",
+          "note": "Not a crash: the mod didn't seem to have an effect.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-30"
+        }
+      ],
+      "id": "stronger-dragons",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Epic Redbags Solitude (PS5)",
+      "category": "Cities / Towns",
+      "status": "unknown",
+      "summary": "Not a crash report: one player says SireTES's PS5 port of Epic Redbags Solitude looks great, but pink exclamation-mark placeholders float above the windmill, which they think means a few meshes are missing. They've asked the porter to take a look.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y8fk3y/ps5_epic_redbags_solitude_by_siretes_missing/",
+          "date": "2026-11-29",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "[PS5] Epic Redbags Solitude (by SireTES) – Missing meshes (pink exclamation marks) above the windmill",
+          "quote": "the city and docks look great, except there are pink diamond exclamation marks (!) floating above the windmill",
+          "note": "Not a crash: a visual placeholder. Tested right below Redbags Solitude with the old Epic Cities - Solitude SSE removed.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-30"
+        }
+      ],
+      "id": "epic-redbags-solitude-ps5",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Apothecary",
+      "category": "Alchemy",
+      "status": "mixed",
+      "summary": "Two players running Apothecary with Ordinator and Summermyst saw minor healing potions priced around 500 septims. One keeps Apothecary lower in the load order (just above combat mods) and keeps using it; the other removed it. No crashes reported.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6mpmz/apothecary_and_summermyst_compatability/19tcd21aplule/",
+          "date": "2026-11-29",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/noface8137 on “Apothecary and Summermyst Compatability”",
+          "quote": "I'm running apothecary, ordinator and summermyst all together. I keep apothecary lower.",
+          "note": "Not a crash. The same player says that when it sits above certain mods, minor healing potions can cost about 500 septims.",
+          "verdict": "mixed",
+          "verified": "read via public Reddit archive 2026-11-30"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6mpmz/apothecary_and_summermyst_compatability/19tcribvjo8bk/",
+          "date": "2026-11-29",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Obsrver98 on “Apothecary and Summermyst Compatability”",
+          "quote": "So yeah, I also have to deal with 500 septim basic healing potions. In the end, I just deleted the mod.",
+          "note": "Not a crash: potion prices, with Apothecary loaded above Ordinator and Summermyst.",
+          "verdict": "mixed",
+          "verified": "read via public Reddit archive 2026-11-30"
+        }
+      ],
+      "id": "apothecary",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "AI Overhaul",
+      "category": "NPCs / AI",
+      "status": "works",
+      "summary": "One player says they run the AI Overhaul Full Version together with JobiWan's dialogue add-ons with no issues.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y62o0w/faithful_faces_npc_overhaul/19tajnpxwtb8l/",
+          "date": "2026-11-28",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Zestyclose-Bug-8339 on “Faithful Faces - NPC Overhaul”",
+          "quote": "I use AI Overhaul Full Version with JobiWan Dialogue with no issues.",
+          "note": null,
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-11-30"
+        }
+      ],
+      "id": "ai-overhaul",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Moss Shaders Restored - Cut Content Restoration",
+      "category": "Textures / Landscape",
+      "status": "unknown",
+      "summary": "Not a crash report: one player says Moss Shaders Restored clashed with Hanging Moss and similar mods and caused texture problems for them. Removing it fixed things.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y864jh/explain_how_to_fix_this_to_me_like_a_dummy_plsss/19td8h0e3qu8y/",
+          "date": "2026-11-29",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Unhappy-Witness731 on “explain how to fix this to me like a dummy PLSSS”",
+          "quote": "tiene choques con hanging moss y otros mods de esa misma categoría, me sucedió igual y quitando moss shaders resolví todo",
+          "note": "Spanish: 'it clashes with Hanging Moss and other mods in the same category; the same happened to me, and removing Moss Shaders fixed everything.' Posted in a thread about a texture glitch on rocks and ivy.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-11-30"
+        }
+      ],
+      "id": "moss-shaders-restored",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
     }
   ]
 }
