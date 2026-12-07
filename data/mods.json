@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-07",
   "verification": "All 14 Reddit threads opened in a real browser on 2026-10-20; dates are post dates (UTC), quotes are verbatim unless marked paraphrase.",
   "current_patch": {
     "label": "PS5 1.001.012",
@@ -9,6 +9,11 @@
     "official_url": "https://elderscrolls.bethesda.net/en-US/news/skyrim-update-august-20"
   },
   "changes": [
+    {
+      "date": "2026-12-07",
+      "text": "Added 3 mods from r/ps5skyrimmods reports (Dec 4 to 7), taking the tracker to 87. Works: Dynamic Display Settings (SWF Edition), Culture of Tamriel and Alt SkyHUD. Diamond Skin - UNP gets a new report of a load-up crash. Skyrim is Luminous and Lux each get a new report.",
+      "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ydb2pj/lux_is_very_dark/"
+    },
     {
       "date": "2026-11-30",
       "text": "Added 7 mods from r/ps5skyrimmods reports (Nov 27 to 30), taking the tracker to 79. Works: Holidays - PS5 (restart the game after downloading) and AI Overhaul. Mixed reports: Fire and Blood and Apothecary. Unknown (not crash reports): Stronger Dragons, Epic Redbags Solitude (PS5) and Moss Shaders Restored. Amazing Follower Tweaks moves from Unknown to Mixed after a works report. A patch for Faithful Faces is reported to fix Danica Pure-Spring's face. Hjertesten Hall and Ordinator each get a new report.",
@@ -378,7 +383,7 @@
       "name": "Diamond Skin - UNP",
       "category": "Body / Textures",
       "status": "bricks",
-      "summary": "Named in a thread about games that won't open after the update, both in a 'brick your app' comment and in a 'do not download' list.",
+      "summary": "Named in a thread about games that won't open after the update, both in a 'brick your app' comment and in a 'do not download' list. On Dec 6 another player whose game kept crashing at load-up said Diamond Skin was the cause of their latest crash.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1w59q5r/so_what_the_hell_did_bethesda_do_this_last_update/",
@@ -390,6 +395,17 @@
           "note": "Listed in a comment: 'Lollygaggin, Clear Map Of Skyrim, Diamond Skin UNP, Pantheon, Pilgrim, Vokriinator, Katana Crafting SE - Do not download any of these mods.' (thread about the game not opening after the update)",
           "verdict": "bricks",
           "verified": "browser-verified 2026-10-20"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ye3gg5/mystery_crash/19tpabt69ibr7/",
+          "date": "2026-12-06",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/ElectricalLow7983 on “Mystery Crash”",
+          "quote": "OMG it’s diamond skin! At least it was on my latest crash lol. Thank you! Though I feel like this kind of crash has happened before without any of the listed mods. So, there are just game-breaking landline mods out there?",
+          "note": "The game kept crashing on load-up and would not open until reinstalled; the player traced their latest crash to Diamond Skin, but says similar crashes happened before without it.",
+          "verdict": "bricks",
+          "verified": "read via public Reddit archive 2026-12-07"
         }
       ],
       "id": "diamond-skin-unp",
@@ -911,6 +927,17 @@
           "note": "Running Lux with Azurite Weathers 3 and the AW3 Lux patch.",
           "verdict": "works",
           "verified": "read via Reddit feed 2026-11-16"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ydb2pj/lux_is_very_dark/19tni8x0bxtup/",
+          "date": "2026-12-05",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Acceptable-Slide6267 on “Lux is very dark”",
+          "quote": "I use it together with Lux brighter template and have brightness turned up a bit. For me it looks really good and doesn't get to dark, even where there aren't to many light sources.",
+          "note": "Reply in a thread about Lux looking very dark; the original poster later said the darkness came from a window shadows mod.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-07"
         }
       ],
       "id": "lux",
@@ -3029,7 +3056,7 @@
       "name": "Skyrim is Luminous",
       "category": "Lighting",
       "status": "unknown",
-      "summary": "Not a crash report: one player says some light sources (chandeliers, wall sconces) weren't giving off light with it while running Azurite Weathers 3. They lit up after switching to Relighting Skyrim with Luminosity.",
+      "summary": "Not a crash report: one player says some light sources (chandeliers, wall sconces) weren't giving off light with it while running Azurite Weathers 3. They lit up after switching to Relighting Skyrim with Luminosity. Another player runs the Interiors Only version with Azurite Weathers 3.15 as part of their setup.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1y6huns/should_i_use_luminosity_lighting_overhaul_or/19tfc9j4z1n1e/",
@@ -3040,9 +3067,100 @@
           "quote": "With skyrim is Luminous, some of the light sources were not emitting light (chandeliers, wall sconces,etc). I noticed those sources were lit when i switched to relighting skyrim and luminosity. Im running azurite weathers 3 (newest version)",
           "verdict": "unknown",
           "verified": "read via public Reddit archive 2026-12-04"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ydb2pj/lux_is_very_dark/19tpbv9s27syo/",
+          "date": "2026-12-06",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Fit-Space6080 on “Lux is very dark”",
+          "quote": "I use Azurite Weathers 3.15 with Skyrim is Luminous Interiors Only and use DDS and BSC to fine tune the lighting for Interiors and Exteriors.",
+          "note": "Uses the Interiors Only version; quote trimmed.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-07"
         }
       ],
       "id": "skyrim-is-luminous",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Dynamic Display Settings (SWF Edition)",
+      "category": "UI / Display",
+      "status": "works",
+      "summary": "One player says they use DDS (with Azurite Weathers 3.15 and Skyrim is Luminous Interiors Only) to fine-tune interior and exterior lighting. Another suggests it for adjusting brightness. No crash reports seen.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ydb2pj/lux_is_very_dark/19tpbv9s27syo/",
+          "date": "2026-12-06",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Fit-Space6080 on “Lux is very dark”",
+          "quote": "I use Azurite Weathers 3.15 with Skyrim is Luminous Interiors Only and use DDS and BSC to fine tune the lighting for Interiors and Exteriors.",
+          "note": "Quote trimmed to the part about this mod.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-07"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ydb2pj/lux_is_very_dark/19tomwspsastf/",
+          "date": "2026-12-05",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/benjthorpe on “Lux is very dark”",
+          "quote": "Also you can use DDS to customize brightness  https://creations.bethesda.net/en/skyrim/details/77a606d8-2f26-423e-b113-b773df471f63/Dynamic_Display_Settings__SWF_Edition_",
+          "note": "A suggestion, not a test report; links the Creations page.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-07"
+        }
+      ],
+      "id": "dynamic-display-settings",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/details/77a606d8-2f26-423e-b113-b773df471f63/Dynamic_Display_Settings__SWF_Edition_",
+      "side_notes": []
+    },
+    {
+      "name": "Culture of Tamriel",
+      "category": "Architecture / Cities",
+      "status": "works",
+      "summary": "One player says they added Culture of Tamriel and haven't looked back. A short positive report with no crash details.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ydbn2q/what_works_pairs_well_with_cleverchuarf/19tonyd5jxocl/",
+          "date": "2026-12-05",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Ravenclaw_FC3 on “What works pairs well with Cleverchuarf?”",
+          "quote": "I slapped Culture of Tamriel and haven't looked back. Been swapping between Skyland AIO and a to mixture of Skyland Architecture + Vanaheimr Landscapes, still not sure. Might even swap back to Tones of Talos AIO..",
+          "note": null,
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-07"
+        }
+      ],
+      "id": "culture-of-tamriel",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Alt SkyHUD",
+      "category": "UI",
+      "status": "works",
+      "summary": "One player uses Alt SkyHUD to change the HUD layout and says the health bar and the shout bar next to it always stay visible. Short report, no crashes mentioned.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yf1pv3/nordic_uisky_ui_shout_meter/19trijek9bjc4/",
+          "date": "2026-12-07",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Life_Psychology1237 on “Nordic UI(Sky UI) Shout Meter”",
+          "quote": "I use Alt SkyHUD because I want to change the layout, but the health bar—along with the shout bar next to it—always remains visible.",
+          "note": "Mentioned as a way to keep the shout meter visible, in a thread about Nordic UI hiding it with the health bar.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-07"
+        }
+      ],
+      "id": "alt-skyhud",
       "mod_last_updated": null,
       "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
       "side_notes": []
