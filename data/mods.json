@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-11",
   "verification": "All 14 Reddit threads opened in a real browser on 2026-10-20; dates are post dates (UTC), quotes are verbatim unless marked paraphrase.",
   "current_patch": {
     "label": "PS5 1.001.012",
@@ -305,8 +305,8 @@
     {
       "name": "Pilgrim - A Religion Overhaul",
       "category": "Gameplay / Religion",
-      "status": "bricks",
-      "summary": "Reported to cause a frozen loading screen, and still reported as 'killing the game' in September.",
+      "status": "mixed",
+      "summary": "In August and September, players reported that Pilgrim caused a frozen loading screen and was 'killing the game'. On Dec 11, a player said Pilgrim had been re-uploaded and 'so far it is working swimmingly', and another commenter noted a new version came out this week. The older reports may only apply to the earlier upload.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1vuoq8q/broken_mods_cause_the_loading_screen_freeze/",
@@ -340,6 +340,17 @@
           "note": null,
           "verdict": "bricks",
           "verified": "browser-verified 2026-10-20"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yi3yq0/pilgrim/",
+          "date": "2026-12-11",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Pilgrim",
+          "quote": "Pilgrim has been re-uploaded and so far it is working swimmingly.",
+          "note": "About the re-uploaded version. Another commenter noted on Dec 11 that a new version of Pilgrim came out this week.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-11"
         }
       ],
       "id": "pilgrim-a-religion-overhaul",
@@ -837,8 +848,8 @@
     {
       "name": "Unofficial Skyrim Special Edition Patch (USSEP)",
       "category": "Bug fixes",
-      "status": "works",
-      "summary": "A thread claimed USSEP and Lux Orbis are incompatible, but replies traced the crash to missing Lux files, and the full USSEP works for another player. If it crashes alongside Lux, check that every Lux master file is installed.",
+      "status": "mixed",
+      "summary": "A thread claimed USSEP and Lux Orbis are incompatible, but replies traced the crash to missing Lux files, and the full USSEP works for another player. If it crashes alongside Lux, check that every Lux master file is installed. After the USSEP 4.4 update in December, one player who uses Lux reported crashes about half the time when opening the map in a dungeon or cave, while another said they have never had crashes after updating USSEP. The cause isn't confirmed.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1w8399i/ussep_arthmoor_lux_orbis_not_compatible_needs/",
@@ -861,6 +872,28 @@
           "note": "The crash was caused by missing Lux files, not USSEP.",
           "verdict": "works",
           "verified": "browser-verified 2026-10-20"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yh3pg6/ussep_update_crashes_anyone/",
+          "date": "2026-12-09",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "USSEP update - crashes anyone?",
+          "quote": "Just updated my USSEP in creations club today. But I'm noticing I'm getting crashes about 50% of the time when I open my map in a dungeon or cave.",
+          "note": "The poster uses Lux and later wondered if the issue is on the Lux side. A commenter said they have never had crashes after updating USSEP. Cause not confirmed.",
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-12-11"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yh3pg6/ussep_update_crashes_anyone/19tx1lm29ghcw/",
+          "date": "2026-12-10",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Life_Psychology1237 on “USSEP update - crashes anyone?”",
+          "quote": "Also, I’ve never experienced any crashes after updating USSEP.",
+          "note": null,
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-11"
         }
       ],
       "id": "unofficial-skyrim-special-edition-patch-ussep",
@@ -903,8 +936,8 @@
     {
       "name": "Lux",
       "category": "Lighting",
-      "status": "works",
-      "summary": "A player is replaying the main story with Lux and Azurite Weathers 3 and having a blast. The one crash thread (its post has since been deleted) was explained by missing Lux master files, so install all the Lux master files.",
+      "status": "mixed",
+      "summary": "A player is replaying the main story with Lux and Azurite Weathers 3 and having a blast. The one crash thread (its post has since been deleted) was explained by missing Lux master files, so install all the Lux master files. On Dec 9, a player using Lux said the game crashes about half the time when they open the map in a dungeon or cave. They think it started with the USSEP 4.4 update, while a commenter said this map crash with Lux in Dwarven ruins or Castle Volkihar has been around for a while and that a Lux update is planned. The cause isn't confirmed.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1w6vdg3/lux_crashing/",
@@ -938,6 +971,17 @@
           "note": "Reply in a thread about Lux looking very dark; the original poster later said the darkness came from a window shadows mod.",
           "verdict": "works",
           "verified": "read via public Reddit archive 2026-12-07"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yh3pg6/ussep_update_crashes_anyone/",
+          "date": "2026-12-09",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "USSEP update - crashes anyone?",
+          "quote": "I'm noticing I'm getting crashes about 50% of the time when I open my map in a dungeon or cave.",
+          "note": "The poster later said they use Lux. They think it started with the USSEP 4.4 update that week. A commenter said the crash when opening the map in Dwarven ruins or Castle Volkihar with Lux has been around for a while, and that a Lux update is planned. The cause isn't confirmed.",
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-12-11"
         }
       ],
       "id": "lux",
@@ -1246,6 +1290,17 @@
           "note": "A player who is currently running Ordinator. They don't say which version, and they report no problems with Ordinator itself.",
           "verdict": "works",
           "verified": "read via public Reddit archive 2026-11-30"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yicz4s/hi_all/",
+          "date": "2026-12-11",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Hi all",
+          "quote": "My issue is that my perk trees arent updating from the Ordinator mod and are just showing the basic skill trees. I have Simple Workaround Framework enabled, Ive removed any mods which i think are causing issues aswell but to no avail.",
+          "note": "Not a crash: perk trees stayed vanilla. No replies yet.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-12-11"
         }
       ],
       "id": "ordinator",
@@ -1355,7 +1410,7 @@
       "name": "JK's Interiors",
       "category": "Interiors",
       "status": "mixed",
-      "summary": "One player testing with only USSEP, Simple Workaround Framework and one other mod found an NPC added by JK's Interiors had a black face. Another uses it and says it has some other problems but is worth it. A third says it changes the doors at Silus's house (Dawnstar) and Jorrvaskr, and even with the patch they couldn't get into the basement. No crashes reported.",
+      "summary": "One player testing with only USSEP, Simple Workaround Framework and one other mod found an NPC added by JK's Interiors had a black face. Another uses it and says it has some other problems but is worth it. A third says it changes the doors at Silus's house (Dawnstar) and Jorrvaskr, and even with the patch they couldn't get into the basement. No crashes reported. On Dec 9, a player using JK's Interiors with Lux saw missing textures in Candlehearth Hall, and the game crashed when they went through a doorway there. Commenters said JK's Interiors and Lux need a patch that isn't on PS yet.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1xpmzk0/face_glitch_from_jk_interiors/",
@@ -1389,6 +1444,17 @@
           "note": "Refers to Silus's house in Dawnstar and Jorrvaskr in Whiterun.",
           "verdict": "unknown",
           "verified": "read via public Reddit archive 2026-12-04"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ygsfqr/missing_textures_in_candlehearth_hall_with_jk_interiors/",
+          "date": "2026-12-09",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Missing textures in candlehearth hall with JK Interiors",
+          "quote": "I'm not sure why the textures here are missing, when I go through the \"threshold\" the game crashes but NPCs can go through it just fine",
+          "note": "Used with Lux. Two commenters said JK's Interiors and Lux aren't compatible without a patch, and that there's no Lux + JK's Interiors patch on PS yet.",
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-12-11"
         }
       ],
       "id": "jk-s-interiors",
@@ -2024,7 +2090,7 @@
       "name": "Mysticism",
       "category": "Magic",
       "status": "mixed",
-      "summary": "One player says the Mysticism magic overhaul works great, but the bundled Scrambled Bugs feature that should make staves grant school XP does not work for them, including with the Sorcerer patch. Another player couldn't get Mysticism's Mark and Recall spells to work: Recall said no mark had been placed.",
+      "summary": "One player says the Mysticism magic overhaul works great, but the bundled Scrambled Bugs feature that should make staves grant school XP does not work for them, including with the Sorcerer patch. Another player couldn't get Mysticism's Mark and Recall spells to work: Recall said no mark had been placed. On Dec 11, one player said Sunbeam does zero damage to undead on the CegoPorts upload and that they use Bendakk's upload, which works fine; another player using the CegoPorts upload says Sunbeam deals damage.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1xyt8ud/question_about_mysticism_and_the_scrambled_bugs/",
@@ -2058,6 +2124,28 @@
           "note": "Not a crash: Mark and Recall didn't work for this player on legendary Survival Mode. They were playing on PS and asked if something special is required.",
           "verdict": "unknown",
           "verified": "read via public Reddit archive 2026-11-23"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yi3yq0/pilgrim/",
+          "date": "2026-12-11",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Pilgrim",
+          "quote": "I still have some bugs with the newly-ish uploaded Mystisicm by CegoPorts (Sunbeam does zero damage to undead), so I still use Bendakk's uploaded version which works fine.",
+          "note": "Not a crash: Sunbeam did no damage to undead for this player on the CegoPorts upload. They say Bendakk's upload works fine.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-12-11"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yi3yq0/pilgrim/19ty9xq2wfc9x/",
+          "date": "2026-12-11",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Life_Psychology1237 on “Pilgrim”",
+          "quote": "I also make use of Cego’s mysticism, but Sunbeam deals damage.",
+          "note": "Not a crash: says Sunbeam works on the CegoPorts upload.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-11"
         }
       ],
       "id": "mysticism",
@@ -2489,6 +2577,28 @@
           "note": "Odd-looking trees near Riften; restarting the app usually fixed it.",
           "verdict": "unknown",
           "verified": "read via public Reddit archive 2026-11-27"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yi5mo8/notwl_update_this_morning/19tyhcxrcfnc4/",
+          "date": "2026-12-11",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/CoquilletteJoyeuse on “NOTWL update this morning?”",
+          "quote": "Wow thank you it works wonderfully",
+          "note": "After the Dec 11 NOTWL update, which a commenter said fixes references, floating trees, and missing textures.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-11"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ygtebb/",
+          "date": "2026-12-09",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Having FPS issues with northern grass+NOTWL (alt) combo.",
+          "quote": "I love NOTWL but my frame drops in the southern part of the map just bothers me too much.",
+          "note": "Not a crash: frame drops while using NOTWL with Northern Grass.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-12-11"
         }
       ],
       "id": "nature-of-the-wild-lands",
@@ -3161,6 +3271,120 @@
         }
       ],
       "id": "alt-skyhud",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Beyond Skyrim: Bruma",
+      "category": "Locations / Quests",
+      "status": "mixed",
+      "summary": "The PlayStation port came out Dec 7. One player played it for about 4 or 5 hours and says they really enjoy it so far. Two players say the game freezes and crashes when they enter the Ayleid ruin Sercen: one can't get past the entrance, and the other got a little farther in before it crashed again. Neither knows the cause; they guessed it might be an NPC, an enemy, or a dungeon item. An optimized all-in-one audio pack was uploaded Dec 9 to cut the download size.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1ygvk6o/beyond_skyrim_bruma_update/",
+          "date": "2026-12-09",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Beyond Skyrim Bruma Update",
+          "quote": "Also I got about 4 or 5 hours into playing it and can say I really enjoy it so far",
+          "note": "The poster (u/pwfan_97) is on PS4, going by their Dec 7 post.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-11"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yh56o2/beyond_skyrim_bruma_crashing_in_sercen/",
+          "date": "2026-12-10",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Beyond skyrim bruma crashing in sercen",
+          "quote": "whenever i enter the alyed ruin sercen it just freezes and hard crashes, i dont know what might cause this",
+          "note": "Crash in one location. The poster later guessed it might be an NPC or the Sercen keystone.",
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-12-11"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yh56o2/beyond_skyrim_bruma_crashing_in_sercen/19tw2qulqnu8y/",
+          "date": "2026-12-10",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Falcon158 on “Beyond skyrim bruma crashing in sercen”",
+          "quote": "Well that interesting it happen to me was well. When i reloaded the game it loaded into the ruin i got a little farther in then it crashed again my best guess is theres a npc or enemy causing the crashing",
+          "note": "A second player who checked their own save. They couldn't get past the staircase leading down into the ruin.",
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-12-11"
+        }
+      ],
+      "id": "beyond-skyrim-bruma",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Water for ENB",
+      "category": "Water / Visuals",
+      "status": "crashes",
+      "summary": "One player couldn't get out of the prologue area because the game crashed every time it loaded while passing Embershard Mine. They traced it to Water for ENB and its master file. Only one report so far.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yhuydg/bleak_falls_infinite_loading_seeking_load_order_help/",
+          "date": "2026-12-10",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Bleak Falls Infinite Loading. Seeking Load Order Help",
+          "quote": "For the first 24 hours, I was unable to leave the prologue area, which I later discerned was due to Water for ENB and its Master File causing immediate crashes when trying to load while passing Embershard Mine.",
+          "note": "The player's later infinite loading screen at Bleak Falls Barrow is a separate issue, and they don't tie it to this mod.",
+          "verdict": "crashes",
+          "verified": "read via public Reddit archive 2026-12-11"
+        }
+      ],
+      "id": "water-for-enb",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
+      "side_notes": []
+    },
+    {
+      "name": "Knights of Y'ffre",
+      "category": "NPCs / Quest",
+      "status": "unknown",
+      "summary": "Not a crash report: one player says the quest wouldn't start. Reading or taking the letter did nothing, and changing the load order didn't help. No other reports yet.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yh1huf/quest_mod_not_starting_knights_of_yffre/",
+          "date": "2026-12-09",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Quest mod not starting: Knights of Y'ffre",
+          "quote": "just got added and I went to try it out but the quest wont start. Reading/taking the letter does nothing and changing load order does nothing.",
+          "note": "Not a crash: the quest didn't start. No replies yet.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-12-11"
+        }
+      ],
+      "id": "knights-of-yffre",
+      "mod_last_updated": null,
+      "creations_url": "https://creations.bethesda.net/en/skyrim/details/684834ec-18b4-4802-a130-3789e55dd9d7/Knights_of_Y__39_ffre",
+      "side_notes": []
+    },
+    {
+      "name": "Hollowvale 1st Person Animations",
+      "category": "Animations",
+      "status": "unknown",
+      "summary": "Not a crash report: one player says it sometimes doesn't work when they swap between animation packs, that it seems to remove forward power attacks and lock them in place, and that it doesn't work alongside other animation packs. A commenter thinks the missing forward power attack is on purpose, to emulate Silent Hill. No crash reports seen.",
+      "reports": [
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yfr1v1/hollowvale_1st_person_animations_broken/",
+          "date": "2026-12-08",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Hollowvale 1st Person Animations broken?",
+          "quote": "Sometimes it straight up doesn't work when I'm swapping out and trying out different animation packs. Biggest issue, though, is how it seems to remove forward power attacks completely, locking you in place.",
+          "note": "Not a crash: animation behavior the poster considers broken. A commenter replied that the forward power attack was most likely removed on purpose to emulate Silent Hill.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-12-11"
+        }
+      ],
+      "id": "hollowvale-1st-person-animations",
       "mod_last_updated": null,
       "creations_url": "https://creations.bethesda.net/en/skyrim/all?platforms=PS",
       "side_notes": []
