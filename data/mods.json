@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-14",
   "verification": "All 14 Reddit threads opened in a real browser on 2026-10-20; dates are post dates (UTC), quotes are verbatim unless marked paraphrase.",
   "current_patch": {
     "label": "PS5 1.001.012",
@@ -9,6 +9,11 @@
     "official_url": "https://elderscrolls.bethesda.net/en-US/news/skyrim-update-august-20"
   },
   "changes": [
+    {
+      "date": "2026-12-14",
+      "text": "Ordinator gets follow-up reports from the Dec 11 thread where a player's perk trees stayed vanilla: replies pointed to a conflict with a 'faster leveling' mod, and the player said swapping that mod out fixed it. Status stays Unknown.",
+      "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yicz4s/hi_all/19tyuve7m2ypv/"
+    },
     {
       "date": "2026-12-07",
       "text": "Added 3 mods from r/ps5skyrimmods reports (Dec 4 to 7), taking the tracker to 87. Works: Dynamic Display Settings (SWF Edition), Culture of Tamriel and Alt SkyHUD. Diamond Skin - UNP gets a new report of a load-up crash. Skyrim is Luminous and Lux each get a new report.",
@@ -1267,7 +1272,7 @@
       "name": "Ordinator - Perks of Skyrim",
       "category": "Perks",
       "status": "unknown",
-      "summary": "After a recent update, one player said Ordinator claimed it was missing files. Two commenters said it isn't broken: enable it while offline, and the updated Enai mods now require Simple Workaround Framework. On Nov 29 another player said they're running it with Apothecary and Summermyst and didn't mention any problems with it.",
+      "summary": "After a recent update, one player said Ordinator claimed it was missing files. Two commenters said it isn't broken: enable it while offline, and the updated Enai mods now require Simple Workaround Framework. On Nov 29 another player said they're running it with Apothecary and Summermyst and didn't mention any problems with it. On Dec 11 another player's perk trees stayed vanilla with Ordinator; replies pointed to a conflict with a 'faster leveling' mod, and the player said swapping that mod out fixed it.",
       "reports": [
         {
           "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1xrmp5p/ordinator_update_seems_to_be_broken_for_ps5/",
@@ -1298,9 +1303,31 @@
           "source": "r/ps5skyrimmods",
           "title": "Hi all",
           "quote": "My issue is that my perk trees arent updating from the Ordinator mod and are just showing the basic skill trees. I have Simple Workaround Framework enabled, Ive removed any mods which i think are causing issues aswell but to no avail.",
-          "note": "Not a crash: perk trees stayed vanilla. No replies yet.",
+          "note": "Not a crash: perk trees stayed vanilla. Replies the same day pointed to a conflict with a 'faster leveling' mod, and the poster said swapping that mod out fixed it.",
           "verdict": "unknown",
           "verified": "read via public Reddit archive 2026-12-11"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yicz4s/hi_all/19tyubtlkg3lv/",
+          "date": "2026-12-11",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/Life_Psychology1237 on “Hi all”",
+          "quote": "Perk mods and \"faster leveling\" mods (or any others that alter skill growth rates) are incompatible.",
+          "note": "Reply to the player whose perk trees stayed vanilla. Not a crash report.",
+          "verdict": "unknown",
+          "verified": "read via public Reddit archive 2026-12-14"
+        },
+        {
+          "url": "https://www.reddit.com/r/ps5skyrimmods/comments/1yicz4s/hi_all/19tyuve7m2ypv/",
+          "date": "2026-12-11",
+          "date_precision": "exact",
+          "source": "r/ps5skyrimmods",
+          "title": "Comment by u/SigmaEntropy on “Hi all”",
+          "quote": "Seems to have fixed it :) thank you very much :)",
+          "note": "The original poster, after swapping out their faster leveling mod as suggested. Not a crash.",
+          "verdict": "works",
+          "verified": "read via public Reddit archive 2026-12-14"
         }
       ],
       "id": "ordinator",
